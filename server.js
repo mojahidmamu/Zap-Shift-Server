@@ -20,7 +20,7 @@ app.use(
   }),
 );
 
-// middleware
+// middleware is required 
 app.use(express.json());
 
 const verifyFBToken = async (req, res, next) => {
